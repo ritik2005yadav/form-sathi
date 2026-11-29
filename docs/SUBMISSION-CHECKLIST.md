@@ -8,12 +8,12 @@
   git add .
   git commit -m "Form Saathi: voice-first form filling prototype"
   git branch -M main
-  git remote add origin https://github.com/ritik2005yadav/form-saathi.git
+  git remote add origin https://github.com/ritik2005yadav/form-sathi.git
   git push -u origin main
   ```
 - [ ] Test it from a **fresh clone**, exactly like the judges will:
   ```bash
-  git clone https://github.com/ritik2005yadav/form-saathi.git /tmp/fs-check && cd /tmp/fs-check
+  git clone https://github.com/ritik2005yadav/form-sathi.git /tmp/fs-check && cd /tmp/fs-check
   docker compose up --build
   ```
   Then open http://localhost:3000. You should see the welcome screen, not a default server page.
