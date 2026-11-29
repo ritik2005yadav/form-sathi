@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Form Saathi · Pitch deck</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Arial, "Noto Sans", "Noto Sans Devanagari", sans-serif; color: #1d2433; }
+  .slide { width: 13.333in; height: 7.5in; padding: 0.6in 0.75in; page-break-after: always; position: relative; background: #fbf9f5; overflow: hidden; }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e2731b; margin: 0 0 8px; }
+  h1 { font-size: 44px; line-height: 1.15; margin: 0 0 18px; color: #0f6b5c; }
+  h2 { font-size: 34px; line-height: 1.2; margin: 0 0 20px; color: #0f6b5c; }
+  p, li { font-size: 19px; line-height: 1.4; }
+  ul { margin: 0; padding-left: 26px; }
+  li { margin-bottom: 8px; }
+  .lead { font-size: 25px; color: #333; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+  .cols3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+  .card { background: #fff; border: 1px solid #e4ded4; border-radius: 14px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 8px; font-size: 21px; color: #0f6b5c; }
+  .card p, .card li { font-size: 18px; margin: 0 0 6px; }
+  .card .big { font-size: 38px; font-weight: 800; color: #0f6b5c; margin: 0 0 2px; line-height: 1.1; }
+  .tight li { font-size: 17px; margin-bottom: 5px; }
+  .tight p { font-size: 17px; }
+  .src { font-size: 13px; color: #6b7280; position: absolute; bottom: 0.35in; left: 0.75in; right: 0.75in; }
+  .foot { position: absolute; bottom: 0.35in; right: 0.75in; font-size: 13px; color: #9aa0a6; }
+  table { border-collapse: collapse; width: 100%; font-size: 17px; }
+  th, td { text-align: left; border-bottom: 1px solid #e4ded4; padding: 9px 10px; vertical-align: top; }
+  th { color: #0f6b5c; font-size: 16px; }
+  .title-slide { background: #0f6b5c; color: #fff; display: flex; flex-direction: column; justify-content: center; }
+  .title-slide h1 { color: #fff; font-size: 64px; }
+  .title-slide .lead { color: #dcefe9; }
+  .title-slide .kicker { color: #ffd2a8; }
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 10px; }
+  .flow .card { border-top: 5px solid #e2731b; }
+  .num { font-size: 15px; font-weight: 800; color: #e2731b; }
+  img.shot { width: 100%; border: 1px solid #ddd; border-radius: 10px; }
+  .quote { font-size: 23px; font-style: italic; color: #333; border-left: 5px solid #e2731b; padding-left: 16px; margin: 14px 0; }
+</style>
+</head>
+<body>
+
+<section class="slide title-slide">
+  <p class="kicker">India Runs on Voice · Track 01: Civic services</p>
+  <h1>Form Saathi<br />Just speak, we'll fill the form.</h1>
+  <p class="lead">A voice-first assistant that turns any government form into a simple conversation in the citizen's own language. Works in Hindi, Kannada, Tamil, Telugu, Bengali, Marathi and English, including mixed speech like Hinglish.</p>
+  <p class="lead"><b>If you can speak, you can apply.</b></p>
+  <p class="lead" style="font-size:18px">Team: [your name] · Code: github.com/ritik2005yadav/form-saathi · Demo: [YouTube link]</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">The problem</p>
+  <h2>For millions of Indians, the form is the barrier, not the service</h2>
+  <div class="cols">
+    <div>
+      <p style="font-size:18px">Every public service starts with a form: ration card, pension, income or caste certificate, scheme application, civic complaint. At every government office the same scene repeats: a long queue, one overworked official, and people holding forms they cannot fill.</p>
+      <ul class="tight">
+        <li><b>Language:</b> forms use English or formal, bureaucratic Hindi.</li>
+        <li><b>Literacy:</b> many people can speak fluently but cannot read or write the form.</li>
+        <li><b>Confusing fields:</b> "ward number", "applicant's relation". One wrong field and the application is rejected.</li>
+        <li><b>Portals assume digital skills:</b> logins, OTPs, dropdowns.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card"><p class="big">~10.6%</p><p>of Indians speak English at any level (Census 2011), yet most forms are built around it.</p></div>
+      <div class="card" style="margin-top:14px"><p class="big">1 in 4</p><p>Indians aged 7+ could not read or write at the 2011 Census (literacy about 74%).</p></div>
+      <div class="card" style="margin-top:14px"><p class="big">33% / 57%</p><p>of women / men had ever used the internet (NFHS-5, 2019–21). A phone is not the same as being able to fill a form.</p></div>
+    </div>
+  </div>
+  <p class="src">The result: people pay middlemen, make repeated trips and lose a day's wage each time, or give up on benefits they are entitled to. Sources: Census of India 2011; National Family Health Survey 5 (2019–21).</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">The solution</p>
+  <h2>Form Saathi turns the form into a conversation</h2>
+  <p class="lead">The citizen never sees the form. They answer simple questions in their own language, the way they would answer the official at the counter, and the official form fills itself.</p>
+  <div class="flow">
+    <div class="card"><p class="num">1 · SAY WHAT YOU NEED</p><p>"Mujhe ration card banwana hai" or "ರಸ್ತೆಯಲ್ಲಿ ದೊಡ್ಡ ಗುಂಡಿ ಇದೆ". The right form is picked automatically.</p></div>
+    <div class="card"><p class="num">2 · ANSWER BY VOICE</p><p>One question at a time, in plain words. "Das hazaar kama leta hoon" becomes <b>Monthly income: ₹10,000</b>.</p></div>
+    <div class="card"><p class="num">3 · CONFIRM</p><p>Names, numbers and money are read back. Correct anything by voice: "Nahi, aay baarah hazaar hai".</p></div>
+    <div class="card"><p class="num">4 · GET PROOF</p><p>Reference number, SMS receipt, a printable bilingual form, and a list of documents to bring. Ask "Mera form kahan tak pahuncha?" anytime.</p></div>
+  </div>
+  <p style="margin-top:22px">Works on a phone browser today. Language is detected from speech. GPS offers the local language (in Tamil Nadu it offers Tamil) and fills district and state. Say "Hindi" or "தமிழ்" anytime to switch. No typing, no reading, no middleman.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">Working prototype</p>
+  <h2>Built and tested end to end in all 7 languages</h2>
+  <div class="cols">
+    <div>
+      <ul class="tight">
+        <li><b>Three real forms:</b> civic complaint (with photo), ration card, old-age pension. Each is a template; pension reused the ration fields and needed only two new questions.</li>
+        <li><b>7 languages:</b> हिंदी, ಕನ್ನಡ, தமிழ், తెలుగు, বাংলা, मराठी, English, plus Bhojpuri words via Hindi. Numbers, digits, yes/no, durations and family members are understood in each language.</li>
+        <li><b>One sentence fills many fields:</b> "teen din se paani nahi aa raha" sets the issue, duration and description.</li>
+        <li><b>Noise and silence handling:</b> live mic meter, "come closer" and "too noisy" prompts, big Yes / No / Skip buttons after two failures, and an operator flag after three.</li>
+        <li><b>Neighbours count:</b> "4 other people reported this pothole; your complaint is added to theirs." Officers see clusters, not noise.</li>
+        <li><b>Officer dashboard with impact numbers:</b> median time to complete, share of answers by voice, share finished without operator help, and CSV export. Each status change sends the citizen an SMS in their language.</li>
+        <li><b>Built for older users:</b> Repeat and Speak slower buttons, and a Share on WhatsApp button for the receipt.</li>
+        <li><b>Privacy built in:</b> only the last 4 Aadhaar digits ever leave the phone, and phone numbers are masked everywhere.</li>
+      </ul>
+    </div>
+    <div>
+      <img class="shot" src="screenshots/2-ration-hindi-submitted.png" alt="Hindi ration card filled by voice" />
+      <p style="font-size:15px;color:#555">Hindi ration card filled entirely by voice: 5 family members understood, income corrected by voice, reference number and SMS receipt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Who it is for</p>
+  <h2>Users, and how many there could be</h2>
+  <div class="cols3">
+    <div class="card"><h3>Citizens who struggle with forms</h3><p>Low-literacy adults, older people, migrant workers far from their home state, and first-time digital users. With 1 in 4 people aged 7+ unable to read or write, and far more uncomfortable with official language, this is a <b>30–40 crore person</b> problem (our estimate).</p></div>
+    <div class="card"><h3>Welfare applicants</h3><p>About <b>80 crore people</b> are covered by the National Food Security Act alone, and crores more apply each year for pensions, certificates and scheme benefits. Every one of these starts with a form.</p></div>
+    <div class="card"><h3>Front-line officials and CSC operators</h3><p>They spend their day filling or fixing forms for others. With Form Saathi at the counter, they get complete, correct applications and shorter queues.</p></div>
+  </div>
+  <p style="margin-top:22px"><b>Realistic first target:</b> one district with 10–20 lakh people. If 5% of residents use it once, that is <b>50,000–1,00,000 citizens in year one</b>.</p>
+  <p class="src">NFSA coverage from Government of India figures; the 30–40 crore and district figures are our estimates.</p>
+</section>
+
+<section class="slide">
+  <p class="kicker">What it depends on</p>
+  <h2>Every dependency has a fallback, and the default path costs ₹0</h2>
+  <table>
+    <tr><th>Dependency</th><th>Used for</th><th>If it gets costly or stops working</th></tr>
+    <tr><td>Browser speech recognition (Chrome / Edge)</td><td>Turning speech into text in 7 Indian languages</td><td>Typing and big tap buttons keep the whole flow working. Can switch to Bhashini (Government of India, free) or Sarvam AI.</td></tr>
+    <tr><td>Browser text-to-speech</td><td>Speaking every question</td><td>Every reply is also shown on screen in large text.</td></tr>
+    <tr><td>Our own rule-based parser</td><td>Understanding answers: numbers, names, family, yes/no, durations</td><td>Runs offline in the browser at zero cost. This is the default path, so no AI bill per form.</td></tr>
+    <tr><td>Claude API (optional)</td><td>Only for answers the parser cannot understand</td><td>Off without a key. If the quota runs out or the API is down, the app asks again and then flags the field for an operator. AI output is re-checked by our parser, so it cannot write unexpected values.</td></tr>
+    <tr><td>SMS gateway</td><td>Receipt SMS</td><td>Simulated in the prototype. Any provider (MSG91, Twilio) can be swapped in, and the on-screen and printed receipt remain.</td></tr>
+    <tr><td>Government portals</td><td>Final submission</td><td>Most have no public filing API yet. We start with printable, correctly filled forms and operator-assisted filing, then integrate portal by portal.</td></tr>
+  </table>
+</section>
+
+<section class="slide">
+  <p class="kicker">Launch plan</p>
+  <h2>Start at the counter, where the queue already is</h2>
+  <div class="cols">
+    <div>
+      <div class="card"><h3>Month 1–2 · Pilot in two wards</h3><p>One Kannada ward in Bengaluru and one Hindi ward in Patna or Lucknow, with a civic NGO partner and 10 ward-office / CSC operators who use Form Saathi at the counter. Goal: 1,000 completed forms.</p></div>
+      <div class="card" style="margin-top:14px"><h3>Month 3–6 · Reach phones without smartphones</h3><p>WhatsApp voice-note bot and a missed-call phone line (IVR). More forms: old-age pension, income and caste certificates, scheme applications.</p></div>
+      <div class="card" style="margin-top:14px"><h3>Month 6–12 · City and state partnerships</h3><p>Municipal corporations and state e-governance departments get the officer dashboard and clean, de-duplicated data. Portal integrations begin.</p></div>
+    </div>
+    <div>
+      <h3 style="color:#0f6b5c;font-size:22px;margin-top:0">How we reach the first users</h3>
+      <ul>
+        <li>Operators at ward offices, ration shops and CSCs: the queue is the distribution.</li>
+        <li>Posters with a QR code and phone number at ration shops and ward offices.</li>
+        <li>ASHA and anganwadi workers and self-help groups, who already help families with paperwork.</li>
+        <li>Every SMS receipt carries the link, so neighbours share it.</li>
+      </ul>
+      <h3 style="color:#0f6b5c;font-size:22px">How we sustain it</h3>
+      <ul>
+        <li>Per-ward or per-department subscription for cities and states.</li>
+        <li>A small per-form fee for CSC operators, who save time on every citizen.</li>
+        <li>CSR and civic-tech grants for the free citizen app.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Impact and how we'll know it worked</p>
+  <h2>Measured from day one of the pilot</h2>
+  <div class="cols">
+    <div>
+      <ul>
+        <li><b>Already measured by the prototype:</b> the dashboard shows median time to complete, share of answers given by voice, share finished without operator help, and retries per form.</li>
+        <li><b>Completion rate:</b> share of citizens who start and finish a form. Target 80% or higher.</li>
+        <li><b>Time to complete:</b> under 3 minutes, versus 15–30 minutes with help today.</li>
+        <li><b>Rejection rate:</b> applications sent back for errors, compared with paper forms from the same office.</li>
+        <li><b>Repeat visits</b> and <b>middleman use</b>, from a one-question voice survey after submission.</li>
+        <li><b>Reach:</b> share of users who are elderly, women or first-time digital users.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card"><h3>Main risk: wrong data in an official form</h3><p>A misheard name or number could get an application rejected, and users who can't read can't catch it themselves.</p><p><b>How we reduce it:</b> every name, number and amount is read back and confirmed by voice. Unsure answers are flagged for an operator instead of guessed. The citizen gets a spoken and SMS copy of exactly what was filed.</p></div>
+      <div class="card" style="margin-top:14px"><h3>Second risk: adoption by government</h3><p>We begin with printable forms and operator-assisted filing, which need no integration, and earn integrations with pilot data.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide title-slide">
+  <p class="kicker">At the finale we will build</p>
+  <h1 style="font-size:46px">From prototype to the counter</h1>
+  <ul class="lead" style="font-size:23px">
+    <li>Read Aadhaar and other documents from a photo instead of speaking numbers aloud.</li>
+    <li>WhatsApp voice notes and a phone-call line for people without smartphones.</li>
+    <li>Pension, certificates and scheme forms, plus more languages.</li>
+    <li>Operator mode for CSCs: one operator serving a queue, faster.</li>
+  </ul>
+  <p class="lead" style="margin-top:30px"><b>India has built strong public services. Form Saathi lets people use them in the most natural way they know: by speaking.</b></p>
+</section>
+
+</body>
+</html>

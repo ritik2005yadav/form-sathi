@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    # Published on this machine only: open http://localhost:3000
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      # Optional. Leave unset and the app uses its built-in parser.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - AI_MODEL=${AI_MODEL:-claude-opus-5-5}
+      - SEED_DEMO=${SEED_DEMO:-true}
+      # Set to false on a public deployment: the prototype dashboard has no login.
+      - ADMIN_ENABLED=${ADMIN_ENABLED:-true}
+    restart: unless-stopped

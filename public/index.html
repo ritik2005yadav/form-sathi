@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Saathi: just speak, we'll fill the form</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◉</span> Form Saathi</div>
+    <nav class="lang-chips" id="langChips" aria-label="Language"></nav>
+    <div class="topbar-right">
+      <span class="badge" id="aiBadge" title="AI status">…</span>
+      <a class="link" href="/admin.html">Officer dashboard</a>
+    </div>
+  </header>
+
+  <section class="welcome" id="welcome">
+    <h1>अगर आप बोल सकते हैं, तो आवेदन कर सकते हैं।</h1>
+    <p class="sub">If you can speak, you can apply.</p>
+    <p class="langs-line">हिंदी · ಕನ್ನಡ · தமிழ் · తెలుగు · বাংলা · मराठी · English</p>
+    <p class="hint">Ration card application · Civic complaint</p>
+    <button class="btn-start" id="startBtn" type="button">शुरू करें · Start</button>
+    <p class="fine">Uses your microphone, and your location if you allow it, only to fill the form.<br />
+      Demo prototype: please use sample details, not your real Aadhaar or phone number.</p>
+  </section>
+
+  <main class="app hidden" id="app">
+    <section class="talk" aria-label="Conversation">
+      <div class="notice hidden" id="notice" role="status"></div>
+      <ol class="chat" id="chat" aria-live="polite"></ol>
+      <p class="interim" id="interim" aria-live="polite"></p>
+
+      <div class="mic-row">
+        <button class="mic" id="micBtn" type="button" aria-label="Tap to speak">
+          <span class="mic-ring" id="micRing"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+        </button>
+        <div class="mic-side">
+          <p class="mic-state" id="micState"></p>
+          <div class="meter" aria-hidden="true"><div class="meter-fill" id="meterFill"></div></div>
+          <div class="assist">
+            <button class="assist-btn" id="repeatBtn" type="button">🔁 <span></span></button>
+            <button class="assist-btn" id="slowBtn" type="button" aria-pressed="false">🐢 <span></span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick" id="quick"></div>
+
+      <form class="type-row" id="typeForm" autocomplete="off">
+        <input id="typeInput" type="text" maxlength="300" />
+        <button type="submit" id="sendBtn">भेजें</button>
+      </form>
+    </section>
+
+    <aside class="sheet" aria-label="Form">
+      <div class="sheet-head">
+        <h2 id="formTitle">—</h2>
+        <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <ul class="fields" id="fields"></ul>
+
+      <div class="receipt hidden" id="receipt">
+        <p class="ref-label" id="refLabel"></p>
+        <p class="ref" id="refNo"></p>
+        <div class="sms">
+          <p class="sms-head" id="smsHead"></p>
+          <p class="sms-body" id="smsBody"></p>
+        </div>
+        <p class="docs-head" id="docsHead"></p>
+        <ul class="docs" id="docsList"></ul>
+        <div class="receipt-actions">
+          <a class="btn" id="printLink" href="#" target="_blank" rel="noopener"></a>
+          <a class="btn btn-wa" id="shareLink" href="#" target="_blank" rel="noopener"></a>
+          <button class="btn" id="statusBtn" type="button"></button>
+          <button class="btn btn-primary" id="newBtn" type="button"></button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <input type="file" id="photoInput" accept="image/*" capture="environment" hidden />
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

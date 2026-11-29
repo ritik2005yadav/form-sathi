@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form Saathi · Officer dashboard</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="admin">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◉</span> Form Saathi · Officer dashboard</div>
+    <div class="topbar-right"><a class="link" href="/">← Citizen app</a></div>
+  </header>
+  <main class="admin-main">
+    <p class="demo-note">Prototype dashboard with sample data. Aadhaar and phone numbers are masked. Duplicate complaints about the same problem at the same place are grouped by "similar reports".</p>
+    <section class="stats" id="stats"></section>
+    <h3 class="impact-head">Impact (how we'd know it works)</h3>
+    <section class="stats" id="impact"></section>
+    <div class="filters">
+      <label>Form
+        <select id="fForm"><option value="">All</option><option value="complaint">Civic complaint</option><option value="ration">Ration card</option><option value="pension">Old-age pension</option></select>
+      </label>
+      <label>Status
+        <select id="fStatus"><option value="">All</option><option value="submitted">Submitted</option><option value="in_review">Under review</option><option value="resolved">Completed</option></select>
+      </label>
+      <label><input type="checkbox" id="fFlagged" /> Needs operator help</label>
+      <button class="btn" id="refresh" type="button">Refresh</button>
+      <button class="btn" id="exportCsv" type="button">Export CSV</button>
+    </div>
+    <div class="table-wrap">
+      <table class="apps">
+        <thead>
+          <tr><th>Ref</th><th>Form</th><th>Citizen</th><th>Details</th><th>Place</th><th>Lang</th><th>Department</th><th>Status</th><th>Filed</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>
